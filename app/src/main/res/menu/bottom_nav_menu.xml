@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<!--
+  Dosya: app/src/main/res/menu/bottom_nav_menu.xml  Açıklama: Bu XML dosyası arayüz, navigasyon veya yapılandırma içerir.  Bu yorum, XML yapısının uygulamadaki rolünü açıklar.-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/customerListFragment" android:icon="@android:drawable/ic_menu_myplaces" android:title="@string/customers"/>
+    <item android:id="@+id/productListFragment" android:icon="@android:drawable/ic_menu_agenda" android:title="@string/products"/>
+    <item android:id="@+id/basketFragment" android:icon="@android:drawable/ic_menu_add" android:title="@string/basket"/>
+    <item android:id="@+id/orderListFragment" android:icon="@android:drawable/ic_menu_sort_by_size" android:title="@string/orders"/>
+</menu>

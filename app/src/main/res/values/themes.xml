@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<!--
+  Dosya: app/src/main/res/values/themes.xml  Açıklama: Bu XML dosyası arayüz, navigasyon veya yapılandırma içerir.  Bu yorum, XML yapısının uygulamadaki rolünü açıklar.-->
+<resources>
+    <style name="Theme.OmsMobile" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorSecondary">@color/teal_200</item>
+    </style>
+</resources>

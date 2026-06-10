@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<!--
+  Dosya: app/src/main/res/values/strings.xml  Açıklama: Bu XML dosyası arayüz, navigasyon veya yapılandırma içerir.  Bu yorum, XML yapısının uygulamadaki rolünü açıklar.-->
+<resources>
+    <string name="app_name">OMS Mobile</string>
+    <string name="login">Giriş</string>
+    <string name="email">E-posta</string>
+    <string name="password">Şifre</string>
+    <string name="customers">Müşteriler</string>
+    <string name="products">Ürünler</string>
+    <string name="basket">Sepet</string>
+    <string name="orders">Siparişler</string>
+    <string name="add">Ekle</string>
+    <string name="save">Kaydet</string>
+    <string name="edit">Düzenle</string>
+    <string name="delete">Sil</string>
+    <string name="filter">Filtrele</string>
+    <string name="clear_basket">Sepeti Temizle</string>
+    <string name="create_order">Sipariş Oluştur</string>
+    <string name="empty_list">Kayıt bulunamadı</string>
+    <string name="empty_basket">Sepetiniz boş</string>
+    <string name="total">Toplam: %1$d ₺</string>
+    <string name="logout">Çıkış</string>
+    <string name="confirm_delete">Bu kaydı silmek istediğinize emin misiniz?</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="add_to_basket">Sepete Ekle</string>
+    <string name="customer_name">Ad Soyad</string>
+    <string name="phone">Telefon</string>
+    <string name="address">Adres</string>
+    <string name="customer_type">Müşteri Tipi</string>
+    <string name="product_name">Ürün Adı</string>
+    <string name="product_code">Ürün Kodu</string>
+    <string name="price">Fiyat</string>
+    <string name="stock">Stok</string>
+    <string name="stock_status">Stok Durumu</string>
+    <string name="all_stock">Tümü</string>
+    <string name="in_stock">Stokta</string>
+    <string name="out_of_stock">Stok Yok</string>
+    <string name="person">Bireysel</string>
+    <string name="company">Kurumsal</string>
+    <string name="note">Not</string>
+    <string name="date">Tarih</string>
+    <string name="select_customer">Müşteri Seçin</string>
+    <string name="order_summary">Sipariş Özeti</string>
+    <!-- Hata Mesajları -->
+    <string name="error_name_required">Ad zorunludur</string>
+    <string name="error_phone_required">Telefon zorunludur</string>
+    <string name="error_type_required">Müşteri tipi seçilmelidir</string>
+    <string name="error_invalid_email">Geçersiz e-posta formatı</string>
+    <string name="error_unexpected">İşlem sırasında beklenmeyen hata oluştu</string>
+</resources>

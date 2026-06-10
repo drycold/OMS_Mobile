@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<!--
+  Dosya: app/src/main/res/navigation/nav_graph.xml  Açıklama: Bu XML dosyası arayüz, navigasyon veya yapılandırma içerir.  Bu yorum, XML yapısının uygulamadaki rolünü açıklar.-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/nav_graph" app:startDestination="@id/customerListFragment">
+    <fragment android:id="@+id/customerListFragment" android:name="com.oms.mobile.ui.customer.CustomerListFragment" android:label="@string/customers"/>
+    <fragment android:id="@+id/productListFragment" android:name="com.oms.mobile.ui.product.ProductListFragment" android:label="@string/products"/>
+    <fragment android:id="@+id/basketFragment" android:name="com.oms.mobile.ui.basket.BasketFragment" android:label="@string/basket"/>
+    <fragment android:id="@+id/orderListFragment" android:name="com.oms.mobile.ui.order.OrderListFragment" android:label="@string/orders"/>
+</navigation>

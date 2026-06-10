@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+<!--
+  Dosya: app/src/main/AndroidManifest.xml  Açıklama: Android uygulama bileşenleri, izinler ve yapılandırma bilgileri burada tanımlanır.  Bu yorum, XML yapısının uygulamadaki rolünü açıklar.-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:name=".OmsApplication" android:allowBackup="true" android:icon="@drawable/ic_launcher_foreground" android:label="@string/app_name" android:networkSecurityConfig="@xml/network_security_config" android:roundIcon="@drawable/ic_launcher_foreground" android:supportsRtl="true" android:theme="@style/Theme.OmsMobile" android:usesCleartextTraffic="true">
+        <activity android:name=".ui.auth.LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.main.MainActivity" android:exported="false" android:launchMode="singleTop" android:configChanges="orientation|screenSize|keyboardHidden"/>
+        <activity android:name=".ui.customer.CustomerFormActivity" android:exported="false" android:parentActivityName=".ui.main.MainActivity"/>
+        <activity android:name=".ui.product.ProductFormActivity" android:exported="false" android:parentActivityName=".ui.main.MainActivity"/>
+        <activity android:name=".ui.order.CreateOrderActivity" android:exported="false" android:parentActivityName=".ui.main.MainActivity"/>
+    </application>
+</manifest>

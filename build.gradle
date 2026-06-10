@@ -1,0 +1,5 @@
+// Dosya: build.gradle
+// Açıklama: Bu Gradle dosyası proje derleme ayarları ve bağımlılıkları tanımlar.
+// Bu yorum, derleme yapılandırmasının amacını açıklar.
+
+plugins {    id 'com.android.application' version '8.2.2' apply false}

@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<!--
+  Dosya: app/src/main/res/drawable/ic_launcher_foreground.xml  Açıklama: Bu XML dosyası arayüz, navigasyon veya yapılandırma içerir.  Bu yorum, XML yapısının uygulamadaki rolünü açıklar.-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M30,30h48v48h-48z"/>
+</vector>

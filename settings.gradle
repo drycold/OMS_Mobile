@@ -1,0 +1,6 @@
+// Dosya: settings.gradle
+// Açıklama: Bu Gradle dosyası proje derleme ayarları ve bağımlılıkları tanımlar.
+// Bu yorum, derleme yapılandırmasının amacını açıklar.
+
+pluginManagement {    repositories {        google()        mavenCentral()        gradlePluginPortal()    }}dependencyResolutionManagement {    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)    repositories {        google()        mavenCentral()    }}
+rootProject.name = "OMS Mobile"include ':app'
